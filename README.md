@@ -1,4 +1,4 @@
-<img width="657" height="577" alt="image" src="https://github.com/user-attachments/assets/53034553-2f9a-41b5-a1ae-9c559d78f475" /># 👩‍💻 Areeba Zahid
+👩‍💻 Areeba Zahid
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&pause=800&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Areeba+Zahid;Software+Engineer;Full-Stack+Web+Developer;AI-Powered+Application+Developer;Building+Scalable+%26+Modern+Software" />

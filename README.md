@@ -1,4 +1,4 @@
-# 👩‍💻 Areeba Zahid
+<img width="657" height="577" alt="image" src="https://github.com/user-attachments/assets/53034553-2f9a-41b5-a1ae-9c559d78f475" /># 👩‍💻 Areeba Zahid
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&pause=800&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Areeba+Zahid;Software+Engineer;Full-Stack+Web+Developer;AI-Powered+Application+Developer;Building+Scalable+%26+Modern+Software" />
@@ -131,7 +131,7 @@ Software Engineering
 ## 🌐 Portfolio
 
 <p align="center">
-  <a href="https://areebazahid-portfolio.vercel.app/">
+  <a href="https://myportfolio-seven-alpha-17.vercel.app/">
     <img src="https://img.shields.io/badge/Visit_My_Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
